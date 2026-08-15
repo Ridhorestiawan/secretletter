@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission of love 💘</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="hearts-bg"></div>
+
+  <div id="screen-intro" class="screen active">
+    <div class="intro-box">
+      <div class="emoji-float">🌹💗🌹</div>
+      <h1 id="introTitle"></h1>
+      <p id="introSub"></p>
+      <div id="gallery" class="gallery"></div>
+      <button id="startBtn" class="btn btn-primary btn-big"></button>
+    </div>
+  </div>
+
+  <div id="screen-pin" class="screen">
+    <div class="pin-box">
+      <div class="emoji-float">🔐</div>
+      <h1 id="pinTitle"></h1>
+      <p id="pinHint"></p>
+      <div id="pinDots" class="pin-dots">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+      <div class="keypad">
+        <button class="key" data-digit="1">1</button>
+        <button class="key" data-digit="2">2</button>
+        <button class="key" data-digit="3">3</button>
+        <button class="key" data-digit="4">4</button>
+        <button class="key" data-digit="5">5</button>
+        <button class="key" data-digit="6">6</button>
+        <button class="key" data-digit="7">7</button>
+        <button class="key" data-digit="8">8</button>
+        <button class="key" data-digit="9">9</button>
+        <button class="key special" data-action="clear">C</button>
+        <button class="key" data-digit="0">0</button>
+        <button class="key special" data-action="back">⌫</button>
+      </div>
+      <button id="pinCheck" class="btn btn-primary"></button>
+      <button id="pinHintBtn" class="btn btn-ghost"></button>
+      <p id="pinWrong" class="taunt hidden"></p>
+      <p id="pinHintShow" class="hint-show hidden"></p>
+    </div>
+  </div>
+
+  <div id="screen-question" class="screen">
+    <div class="question-box">
+      <div id="galleryQuestion" class="gallery"></div>
+      <h1 id="qLine1"></h1>
+      <h2 id="qLine2"></h2>
+      <p id="qText1"></p>
+      <p id="qText2"></p>
+      <div class="btn-row">
+        <button id="yesBtn" class="btn btn-yes"></button>
+        <button id="noBtn" class="btn btn-no"></button>
+      </div>
+      <p id="taunt" class="taunt hidden"></p>
+    </div>
+  </div>
+
+  <div id="screen-envelope" class="screen">
+    <div class="envelope-box">
+      <h1 id="envTitle"></h1>
+      <div id="envelopeWrap" class="envelope-wrap">
+        <div class="env-body"></div>
+        <div class="env-letter"><span>💗</span></div>
+        <div class="env-flap"></div>
+        <div class="env-seal">💗</div>
+      </div>
+      <p id="envHint"></p>
+    </div>
+  </div>
+
+  <div id="screen-letter" class="screen">
+    <div class="letter-card">
+      <h1 id="letterTitle"></h1>
+      <p id="letterGreet" class="letter-greet"></p>
+      <div id="letterBody" class="letter-body"></div>
+      <p id="letterClose" class="letter-close"></p>
+      <p id="letterSign" class="letter-sign"></p>
+      <button id="letterBtn" class="btn btn-primary"></button>
+    </div>
+  </div>
+
+  <div id="screen-success" class="screen">
+    <div class="success-box">
+      <div class="big-emoji">🌹🤍🌹</div>
+      <h1 id="sTitle"></h1>
+      <h2 id="sSub"></h2>
+      <div id="gallerySuccess" class="gallery"></div>
+      <p id="sText"></p>
+      <button id="restartBtn" class="btn btn-primary btn-big"></button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
